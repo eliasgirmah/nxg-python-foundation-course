@@ -1,14 +1,4 @@
 # Age Eligibility Checker
-Requirements
-
- Ask for name and age (int)
- Print <name>, you are eligible. or <name>, you can apply in N year(s).
-Sample run
-
-Name: Sara
-Age: 15
-Sara, you can apply in 3 year(s).
-
 user_name = input("Please enter your name: ").strip()
 user_age = int(input("Please enter your age: "))
 
